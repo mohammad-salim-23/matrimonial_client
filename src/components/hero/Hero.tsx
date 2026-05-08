@@ -5,7 +5,7 @@ export default function HeroSection() {
 
   return (
     <section className="relative min-h-screen flex items-center justify-center px-5 py-16 md:py-20 overflow-hidden">
-      {/* ── Video Background ── */}
+      {/* ── video Background ── */}
       <div className="absolute inset-0 z-0">
         <video
           autoPlay
@@ -33,7 +33,7 @@ export default function HeroSection() {
           className="absolute inset-0"
           style={{
             background:
-              "linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.35) 50%, rgba(0,0,0,0.65) 100%)",
+              "linear-gradient(180deg, rgba(0,0,0,0.54) 0%, rgba(0,0,0,0.35) 50%, rgba(0,0,0,0.65) 100%)",
           }}
         />
 
