@@ -176,11 +176,12 @@ export default function Navbar() {
             key={link}
             onClick={() => {
               setActive(link);
-              setMenuOpen(false);
+           
+             setMenuOpen(false);
             }}
             className={`
               font-syne font-bold tracking-tight px-6 py-2 rounded-xl
-              text-[clamp(32px,9vw,56px)] transition-all duration-200
+              text-[clamp(32px,9vw,55px)] transition-all duration-200
               ${
                 active === link
                   ? "bg-linear-to-r from-brand to-accent bg-clip-text text-transparent"
